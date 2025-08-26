@@ -1,0 +1,127 @@
+.hidden {
+    display: none !important;
+}
+
+#splash {
+    font-family: monospace, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    min-height: 100vh;
+}
+
+#splash a, #splash a:visited {
+    color: brown;
+}
+
+#splash .command {
+    display: inline-block;
+    color: brown;
+}
+
+#splash #splash-content {
+    display: flex;
+    flex-direction: column;
+    margin: 5px;
+}
+
+#splash .name {
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+}
+
+#splash .name:before {
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+    content: '';
+    background-image: url(f7a36d5b5eab5146a725.svg);
+    background-size: cover;
+}
+
+#splash .description {
+    color: rgba(0, 0, 0, 0.8);
+}
+
+#splash #instructions {
+    margin-top: 20px;
+    padding: 50px;
+    border: 2px dashed rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    max-width: 530px;
+}
+
+#splash #error {
+    color: brown;
+}
+
+#splash .pseudo-link {
+    text-decoration: underline;
+    cursor: pointer;
+
+}
+
+#splash #copyright {
+    font-size: 0.8em;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+#splash .ps {
+    font-size: 14px;
+}
+
+#analytics-warning {
+    display: flex;
+    position: fixed;
+    padding: 1em;
+    margin: 1em;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border: 1px solid #b3d0e4;
+    border-radius: 5px;
+    background: #1a3242eb;
+    font-family: monospace, sans-serif;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}
+
+#analytics-warning a, #analytics-warning a:visited {
+    color: #ffc6c6;
+}
+
+#close-analytics-warning {
+    background: #764141;
+    border-radius: 5px;
+    border: 0;
+    color: white;
+    padding: 10px;
+    margin-left: 3em;
+    cursor: pointer;
+}
+
+#progress {
+    margin-top: 30px;
+}
+
+.steps {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.shaded {
+    color: #979797;
+}
+
+.block {
+    margin-left: 3ch;
+}
+
